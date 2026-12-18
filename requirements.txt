@@ -1,0 +1,4 @@
+# Python 3.10+:
+bleak>=0.22
+# On Python 3.9 (the macOS system Python), install bleak==0.22.3 instead.
+# start.command picks the right version automatically.
